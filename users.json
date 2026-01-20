@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "cpf": "49550320871",
+      "name": "Raphael Henrique Alves Costa",
+      "saldo": 13514,
+      "payments": [
+        {
+          "id": 1768501218203,
+          "amount": 1486,
+          "description": "Pagamento da parcela do Kwid",
+          "status": "approved",
+          "createdAt": "2026-01-15T18:20:18.203Z"
+        },
+        {
+          "id": 1768505712367,
+          "amount": 1486,
+          "description": "Pagamento da parcela do Kwid",
+          "status": "approved",
+          "createdAt": "2026-01-15T19:35:12.367Z"
+        },
+        {
+          "id": 1768586698368,
+          "amount": 62.3,
+          "description": "Hytale",
+          "status": "pending",
+          "createdAt": "2026-01-16T18:04:58.368Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cpf": "98765432100",
+      "name": "Bob",
+      "saldo": 1500
+    },
+    {
+      "id": 3,
+      "cpf": "21212121211",
+      "name": "Giovana Coelho de Souza Casari Herreras Gonzalez Espada",
+      "saldo": 6480,
+      "payments": [
+        {
+          "id": 1768506632372,
+          "amount": 920,
+          "description": "Pagamento de mensalidade da Faculdade",
+          "status": "approved",
+          "createdAt": "2026-01-15T19:50:32.372Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cpf": "00000000000",
+      "name": "João da Silva",
+      "saldo": 3000
+    },
+    {
+      "id": 5,
+      "cpf": "12345678910",
+      "name": "Produto",
+      "saldo": 10
+    }
+  ]
+}
