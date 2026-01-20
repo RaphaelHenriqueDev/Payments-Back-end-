@@ -2,21 +2,21 @@
   "users": [
     {
       "id": 1,
-      "cpf": "49550320871",
+      "cpf": "xxxxxxxxx00",
       "name": "Raphael Henrique Alves Costa",
       "saldo": 13514,
       "payments": [
         {
           "id": 1768501218203,
           "amount": 1486,
-          "description": "Pagamento da parcela do Kwid",
+          "description": "Pagamento da parcela",
           "status": "approved",
           "createdAt": "2026-01-15T18:20:18.203Z"
         },
         {
           "id": 1768505712367,
           "amount": 1486,
-          "description": "Pagamento da parcela do Kwid",
+          "description": "Pagamento da parcela",
           "status": "approved",
           "createdAt": "2026-01-15T19:35:12.367Z"
         },
